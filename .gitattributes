@@ -1,0 +1,9 @@
+*.cur binary
+*.ani binary
+*.png binary
+*.gif binary
+*.cmd -text
+*.csv -text
+*.txt -text
+*.svg linguist-generated=true
+Try.html linguist-generated=true
